@@ -1,0 +1,16 @@
+[package]
+name = "js-scripting"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = ["tokio"]
+tokio = ["dep:tokio", "tokio/rt", "tokio/time"]
+u64-as-bigint = []
+
+[dependencies]
+boa_engine = { workspace = true }
+boa_runtime = { workspace = true }
+tokio = { workspace = true, optional = true }
+futures = { workspace = true }
+serde_json = { workspace = true }

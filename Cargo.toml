@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = [
+    "example",
+    "js-scripting",
+    "js-scripting-macro"
+]
+
+[workspace.dependencies]
+boa_engine = "0.21"
+boa_runtime = "0.21"
+futures = "0.3"
+tokio = { version = "1", default-features = false }
+serde_json = "1.0"
